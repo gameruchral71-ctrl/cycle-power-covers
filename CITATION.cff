@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or result, please cite it as below. It has not been peer-reviewed."
+title: "Equivalence covers of powers of cycles, k = 2^m - 1 (cases k = 3 and k = 7)"
+type: software
+authors:
+  - family-names: Nyam-Osor
+    given-names: Uchral
+license: MIT
+repository-code: "https://github.com/gameruchral71-ctrl/eq-cycle-powers"
+abstract: >-
+  A computer-assisted determination of the equivalence covering number of C_n^k for k = 3
+  and k = 7, with SAT code, a transfer-graph computation and explicit cover certificates.
+  The mathematics and code were produced by Claude (Anthropic's AI model) in a project
+  directed by Uchral Nyam-Osor.

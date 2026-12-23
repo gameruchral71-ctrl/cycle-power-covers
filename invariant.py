@@ -1,5 +1,3 @@
-import sys
-sys.path.insert(0,'/mnt/project-files/eq-cycle-powers')
 from structure import all_solutions, classes
 def positions(n,k,layer):
     pos={}

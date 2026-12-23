@@ -3,7 +3,7 @@ middle of arbitrarily long valid paths. We enumerate (with blocking clauses) eve
 at positions [c, c+k) of some valid path of P types (local conditions imposed at every vertex v with
 k <= v < P). Restricted to these tuples, G_m keeps all of its cyclic strongly connected components;
 we then compute their periods.  Usage: python3 satscan.py m P c"""
-import sys, math, time, pickle
+import os, sys, math, time, pickle
 from collections import defaultdict
 from pysat.solvers import Cadical153
 from pysat.card import CardEnc, EncType
@@ -32,7 +32,8 @@ while s.solve():
     states.append(st); s.add_clause([-x(v,t) for v,t in zip(mid,st)])
     if len(states)%500==0: print(len(states),'states',round(time.time()-t0),'s',flush=True)
 print('m',m,'P',P,'c',c,'states found',len(states),round(time.time()-t0),'s',flush=True)
-pickle.dump(states,open('logs/satscan_m%d_P%d_c%d.pkl'%(m,P,c),'wb'))
+os.makedirs('logs',exist_ok=True)
+with open('logs/satscan_m%d_P%d_c%d.pkl'%(m,P,c),'wb') as fh: pickle.dump(states,fh)
 S=set(states)
 def okwin(win):   # local conditions at the last vertex of a (k+1)-window
     v=k
