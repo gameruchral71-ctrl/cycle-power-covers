@@ -6,7 +6,7 @@ authors:
   - family-names: Nyam-Osor
     given-names: Uchral
 license: MIT
-repository-code: "https://github.com/gameruchral71-ctrl/eq-cycle-powers"
+repository-code: "https://github.com/gameruchral71-ctrl/cycle-power-covers"
 abstract: >-
   A computer-assisted determination of the equivalence covering number of C_n^k for k = 3
   and k = 7, with SAT code, a transfer-graph computation and explicit cover certificates.

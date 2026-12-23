@@ -1,6 +1,6 @@
 # Equivalence covers of powers of cycles, k = 2^m − 1
 
-[![checks](https://github.com/gameruchral71-ctrl/eq-cycle-powers/actions/workflows/checks.yml/badge.svg)](https://github.com/gameruchral71-ctrl/eq-cycle-powers/actions/workflows/checks.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![checks](https://github.com/gameruchral71-ctrl/cycle-power-covers/actions/workflows/checks.yml/badge.svg)](https://github.com/gameruchral71-ctrl/cycle-power-covers/actions/workflows/checks.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Problem: Yang, arXiv:2610.15635 (11 Oct 2026). It leaves eq(C_n^k) undecided between m+1 and m+2 when k+1 = 2^m and n is even but not divisible by k+1.
 
@@ -13,7 +13,7 @@ Proposed by Uchral Nyam-Osor; mathematics and computations by Claude (AI). Not p
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/gameruchral71-ctrl/eq-cycle-powers && cd eq-cycle-powers
+git clone https://github.com/gameruchral71-ctrl/cycle-power-covers && cd cycle-power-covers
 python3 verify_witness.py                          # stored covers; standard library only, seconds
 pip install -r requirements.txt pytest
 python3 -m pytest                                  # all fast tests, seconds
