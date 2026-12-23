@@ -1,5 +1,4 @@
 import sys
-sys.path.insert(0,'/mnt/project-files/eq-cycle-powers')
 from structure import all_solutions, classes
 from collections import Counter
 def norm(n,k,C):

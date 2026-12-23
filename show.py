@@ -1,5 +1,3 @@
-import sys
-sys.path.insert(0,'/mnt/project-files/eq-cycle-powers')
 from structure import all_solutions, classes, is_tiling
 n,k,t=24,7,4
 sols=all_solutions(n,k,t)
